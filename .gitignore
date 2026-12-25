@@ -1,0 +1,18 @@
+# Secrets
+.env
+
+# Compiled binaries and object files
+*.o
+encrypt_decrypt
+cryption
+architecture_tests
+
+# Temporary vault staging / test / demo outputs
+*.sdfv.tmp
+demo_data/
+demo_visual/
+test/tmp_*
+
+# OS files
+.DS_Store
+Thumbs.db
